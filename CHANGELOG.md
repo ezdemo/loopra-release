@@ -4,6 +4,20 @@
 
 <!-- loopra-changelog:start -->
 
+<!-- loopra-release:v26.11.2802:start -->
+## [26.11.2802](https://github.com/ezdemo/loopra-release/releases/tag/v26.11.2802)
+
+发布日期：2026-11-28 21:07（UTC+8）
+
+### 修复
+- 修复了移动端自定义选项答案无法正常使用的问题，并处理了相关边界情况。
+- 现在支持自定义选项答案的关闭功能。
+
+[查看完整源码变更](<https://github.com/ezdemo/loopra/compare/fb394bc31a567eb5cbac18d1a4c53254f83c4243...3fb05bc278a96fe6ce8bd5102b396814aa5110ff>) · 从 v26.11.2801 到本次构建
+<!-- loopra-release:v26.11.2802:end -->
+
+---
+
 <!-- loopra-release:v26.11.2801:start -->
 ## [26.11.2801](https://github.com/ezdemo/loopra-release/releases/tag/v26.11.2801)
 
