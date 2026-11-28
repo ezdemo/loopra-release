@@ -4,6 +4,19 @@
 
 <!-- loopra-changelog:start -->
 
+<!-- loopra-release:v26.11.2801:start -->
+## [26.11.2801](https://github.com/ezdemo/loopra-release/releases/tag/v26.11.2801)
+
+发布日期：2026-11-28 21:01（UTC+8）
+
+### 修复
+- 修复 WebKitGTK 环境下深色模式文本选中对比度不足的问题，确保选中文字清晰可见。
+
+[查看完整源码变更](<https://github.com/ezdemo/loopra/compare/35202b10ce642c7a9493dba28da6ea75bf6f3253...fb394bc31a567eb5cbac18d1a4c53254f83c4243>) · 从 v26.11.2706 到本次构建
+<!-- loopra-release:v26.11.2801:end -->
+
+---
+
 <!-- loopra-release:v26.11.2706:start -->
 ## [26.11.2706](https://github.com/ezdemo/loopra-release/releases/tag/v26.11.2706)
 
