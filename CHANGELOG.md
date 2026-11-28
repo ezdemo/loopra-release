@@ -4,6 +4,20 @@
 
 <!-- loopra-changelog:start -->
 
+<!-- loopra-release:v26.11.2803:start -->
+## [26.11.2803](https://github.com/ezdemo/loopra-release/releases/tag/v26.11.2803)
+
+发布日期：2026-11-28 21:41（UTC+8）
+
+### 修复
+- 修复了移动端和ACP问题无法关闭的问题。
+- 仅保留可关闭的ask_choice卡片。
+
+[查看完整源码变更](<https://github.com/ezdemo/loopra/compare/3fb05bc278a96fe6ce8bd5102b396814aa5110ff...0066eb14c005ffb6b7d9090ea23352a9ff5f9006>) · 从 v26.11.2802 到本次构建
+<!-- loopra-release:v26.11.2803:end -->
+
+---
+
 <!-- loopra-release:v26.11.2802:start -->
 ## [26.11.2802](https://github.com/ezdemo/loopra-release/releases/tag/v26.11.2802)
 
