@@ -4,6 +4,19 @@
 
 <!-- loopra-changelog:start -->
 
+<!-- loopra-release:v26.11.2901:start -->
+## [26.11.2901](https://github.com/ezdemo/loopra-release/releases/tag/v26.11.2901)
+
+发布日期：2026-11-29 13:56（UTC+8）
+
+### 修复
+- 修复已知推理强度选项的排序问题，使其按强度正确排列。
+
+[查看完整源码变更](<https://github.com/ezdemo/loopra/compare/0066eb14c005ffb6b7d9090ea23352a9ff5f9006...e47bb67a7ad07a1a7c9b4f5e380e8be3fffeb117>) · 从 v26.11.2803 到本次构建
+<!-- loopra-release:v26.11.2901:end -->
+
+---
+
 <!-- loopra-release:v26.11.2803:start -->
 ## [26.11.2803](https://github.com/ezdemo/loopra-release/releases/tag/v26.11.2803)
 
