@@ -4,6 +4,21 @@
 
 <!-- loopra-changelog:start -->
 
+<!-- loopra-release:v26.11.2902:start -->
+## [26.11.2902](https://github.com/ezdemo/loopra-release/releases/tag/v26.11.2902)
+
+发布日期：2026-11-29 16:41（UTC+8）
+
+### 修复
+
+- 修复长对话无法继续滚动到底部的问题。
+- 修复 Claude ACP 会话轮次过早关闭的问题，现在可保持打开以支持工作流后续操作。
+
+[查看完整源码变更](<https://github.com/ezdemo/loopra/compare/e47bb67a7ad07a1a7c9b4f5e380e8be3fffeb117...64962880f542677d744e0d6e7bbbeab3b4516f39>) · 从 v26.11.2901 到本次构建
+<!-- loopra-release:v26.11.2902:end -->
+
+---
+
 <!-- loopra-release:v26.11.2901:start -->
 ## [26.11.2901](https://github.com/ezdemo/loopra-release/releases/tag/v26.11.2901)
 
