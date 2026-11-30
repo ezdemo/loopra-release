@@ -4,6 +4,21 @@
 
 <!-- loopra-changelog:start -->
 
+<!-- loopra-release:v26.11.3001:start -->
+## [26.11.3001](https://github.com/ezdemo/loopra-release/releases/tag/v26.11.3001)
+
+发布日期：2026-11-30 16:06（UTC+8）
+
+### 修复
+
+- 修复会话标题提示词的边界处理问题。
+- 将会话标题提示词调整为自包含形式，减少对外部上下文的依赖。
+
+[查看完整源码变更](<https://github.com/ezdemo/loopra/compare/64962880f542677d744e0d6e7bbbeab3b4516f39...b6654dd2dd8516bb55ee083efd2271f97e6e1cd0>) · 从 v26.11.2902 到本次构建
+<!-- loopra-release:v26.11.3001:end -->
+
+---
+
 <!-- loopra-release:v26.11.2902:start -->
 ## [26.11.2902](https://github.com/ezdemo/loopra-release/releases/tag/v26.11.2902)
 
