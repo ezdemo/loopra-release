@@ -4,6 +4,20 @@
 
 <!-- loopra-changelog:start -->
 
+<!-- loopra-release:v26.12.102:start -->
+## [26.12.102](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.102)
+
+发布日期：2026-12-01 18:54（UTC+8）
+
+### 新增
+
+- 工具执行时长现在会被上报并持久化保存。
+
+[查看完整源码变更](<https://github.com/ezdemo/loopra/compare/d19a15b11efe98a5251aab94cec209603dbafe09...e01544f726ecdc98af0fc161a5f5bd26f5cc8822>) · 从 v26.12.101 到本次构建
+<!-- loopra-release:v26.12.102:end -->
+
+---
+
 <!-- loopra-release:v26.12.101:start -->
 ## [26.12.101](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.101)
 
