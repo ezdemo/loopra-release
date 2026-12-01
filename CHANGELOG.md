@@ -4,6 +4,19 @@
 
 <!-- loopra-changelog:start -->
 
+<!-- loopra-release:v26.12.103:start -->
+## [26.12.103](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.103)
+
+发布日期：2026-12-01 21:35（UTC+8）
+
+### 新增
+- 统一 Composer MCP 与项目控制。
+
+[查看完整源码变更](<https://github.com/ezdemo/loopra/compare/e01544f726ecdc98af0fc161a5f5bd26f5cc8822...3b072bef7760dbacafbd16b53925922af52b651a>) · 从 v26.12.102 到本次构建
+<!-- loopra-release:v26.12.103:end -->
+
+---
+
 <!-- loopra-release:v26.12.102:start -->
 ## [26.12.102](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.102)
 
