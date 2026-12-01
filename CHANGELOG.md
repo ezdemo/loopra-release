@@ -4,6 +4,19 @@
 
 <!-- loopra-changelog:start -->
 
+<!-- loopra-release:v26.12.101:start -->
+## [26.12.101](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.101)
+
+发布日期：2026-12-01 15:18（UTC+8）
+
+### 改进
+- 精简更多Agent设置
+
+[查看完整源码变更](<https://github.com/ezdemo/loopra/compare/b6654dd2dd8516bb55ee083efd2271f97e6e1cd0...d19a15b11efe98a5251aab94cec209603dbafe09>) · 从 v26.11.3001 到本次构建
+<!-- loopra-release:v26.12.101:end -->
+
+---
+
 <!-- loopra-release:v26.11.3001:start -->
 ## [26.11.3001](https://github.com/ezdemo/loopra-release/releases/tag/v26.11.3001)
 
