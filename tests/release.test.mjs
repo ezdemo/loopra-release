@@ -157,7 +157,7 @@ done
   assert.equal(readFileSync(join(installDir, 'loopra'), 'utf8'), binary);
   assert.equal(run('setup-gui.sh', { LOOPRA_VERSION: 'v26.10.1' }), `${base}/download/v26.10.1/loopra-desktop-linux-amd64`);
   assert.equal(readFileSync(join(installDir, 'loopra-desktop'), 'utf8'), binary);
-  assert.equal(run('setup-mirror.sh'), `https://gh-proxy.org/${base}/latest/download/loopra-linux-amd64`);
+  assert.equal(run('setup-mirror.sh'), `https://v4.gh-proxy.org/${base}/latest/download/loopra-linux-amd64`);
   assert.equal(run('setup-gui-mirror.sh', { LOOPRA_MIRROR: 'https://mirror.example/', LOOPRA_VERSION: 'v26.10.1' }),
     `https://mirror.example/${base}/download/v26.10.1/loopra-desktop-linux-amd64`);
 });

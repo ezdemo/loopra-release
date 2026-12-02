@@ -29,7 +29,7 @@ npm install -g loopra-dist --foreground-scripts
 
 无论哪种方式，每一步进度（校验包 → 镜像选择 → 解压 → 定位安装器 → 执行安装 → 完成）都会记录到 `~/.loopra/install.log`；安装出错时 npm 会自动打印捕获到的脚本输出。
 
-**镜像选择（GitHub 代理镜像）**：未设置 `LOOPRA_MIRROR` 时，postinstall 会**自动测速**：并发 HEAD 探测各候选代理（`gh-proxy.org` / `ghfast.top` / `gh-proxy.com` / `ghproxy.net`），每候选 3 轮取中位延迟，自动选用最快者（GitHub 直连的 HEAD 延迟不代表实际下载可用性，不参与比拼）；全部探测失败则回退 GitHub 直连。测速结果示例：
+**镜像选择（GitHub 代理镜像）**：未设置 `LOOPRA_MIRROR` 时，postinstall 会**自动测速**：并发 HEAD 探测各候选代理（`v4.gh-proxy.org` / `gh-proxy.org` / `ghfast.top` / `gh-proxy.com` / `ghproxy.net`），每候选 3 轮取中位延迟，自动选用最快者（GitHub 直连的 HEAD 延迟不代表实际下载可用性，不参与比拼）；全部探测失败则回退 GitHub 直连。测速结果示例：
 
 ```bash
 [loopra-dist] 测速结果（中位延迟）:
