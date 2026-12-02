@@ -4,6 +4,20 @@
 
 <!-- loopra-changelog:start -->
 
+<!-- loopra-release:v26.12.204:start -->
+## [26.12.204](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.204)
+
+发布日期：2026-12-02 16:22（UTC+8）
+
+### 改进
+
+- 默认镜像源更新为 v4 gh-proxy。
+
+[查看完整源码变更](<https://github.com/ezdemo/loopra/compare/feb7be7e2ebc5eb001fbb5f7fc841d0a45d78dd9...67e503799af9f4898204549a05f806ba2a515b0f>) · 从 v26.12.203 到本次构建
+<!-- loopra-release:v26.12.204:end -->
+
+---
+
 <!-- loopra-release:v26.12.203:start -->
 ## [26.12.203](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.203)
 
