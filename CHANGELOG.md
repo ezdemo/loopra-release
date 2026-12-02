@@ -4,6 +4,20 @@
 
 <!-- loopra-changelog:start -->
 
+<!-- loopra-release:v26.12.205:start -->
+## [26.12.205](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.205)
+
+发布日期：2026-12-02 16:37（UTC+8）
+
+### 新增
+
+- Linux 桌面版支持应用内更新。
+
+[查看完整源码变更](<https://github.com/ezdemo/loopra/compare/67e503799af9f4898204549a05f806ba2a515b0f...e70f0234cee7c7ffc92f80caa480ac792c026208>) · 从 v26.12.204 到本次构建
+<!-- loopra-release:v26.12.205:end -->
+
+---
+
 <!-- loopra-release:v26.12.204:start -->
 ## [26.12.204](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.204)
 
