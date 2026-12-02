@@ -4,6 +4,20 @@
 
 <!-- loopra-changelog:start -->
 
+<!-- loopra-release:v26.12.203:start -->
+## [26.12.203](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.203)
+
+发布日期：2026-12-02 16:08（UTC+8）
+
+### 改进
+
+- 更新 Go 与前端依赖。
+
+[查看完整源码变更](<https://github.com/ezdemo/loopra/compare/8d54dec577c27383163befbe87535ce99a8b202a...feb7be7e2ebc5eb001fbb5f7fc841d0a45d78dd9>) · 从 v26.12.202 到本次构建
+<!-- loopra-release:v26.12.203:end -->
+
+---
+
 <!-- loopra-release:v26.12.202:start -->
 ## [26.12.202](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.202)
 
