@@ -120,8 +120,12 @@ jobs:
           RELEASE_VERSION: ${{ needs.prepare.outputs.version }}
         run: node .release/set-version.mjs source "$RELEASE_VERSION"
 
-      - name: Install Windows installer compiler
-        run: sudo apt-get update && sudo apt-get install -y nsis
+      - name: Install desktop packaging tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y nsis desktop-file-utils
+          bash .release/setup-linux-packaging.sh "$RUNNER_TEMP/loopra-packaging"
+          echo "$RUNNER_TEMP/loopra-packaging" >> "$GITHUB_PATH"
 
       - name: Install icon dependency
         env:
@@ -132,6 +136,11 @@ jobs:
         env:
           RELEASE_VERSION: ${{ needs.prepare.outputs.version }}
         run: bash source/scripts/package.sh --out "$GITHUB_WORKSPACE/dist"
+
+      - name: Build Linux desktop packages
+        env:
+          RELEASE_VERSION: ${{ needs.prepare.outputs.version }}
+        run: bash .release/package-linux-desktop.sh source dist "$RELEASE_VERSION"
 
       - name: Stage release packages
         run: node .release/stage-assets.mjs dist release-packages

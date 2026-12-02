@@ -25,7 +25,7 @@ export async function publishRelease({ tag, releaseId, releaseSha, token, reques
   if (release.prerelease) throw new Error('Expected a stable release');
   const hashes = metadata.artifacts || {};
   const names = Object.keys(hashes);
-  if (!isLoopraxRelease(names) || names.some(name => downloadName(name) !== name || !/^[a-f0-9]{64}$/.test(hashes[name]))) {
+  if (!isLoopraxRelease(names, true) || names.some(name => downloadName(name) !== name || !/^[a-f0-9]{64}$/.test(hashes[name]))) {
     throw new Error('Build metadata must contain every LoopraX package checksum');
   }
   if (release.assets.length !== names.length || new Set(release.assets.map(asset => asset.name)).size !== names.length ||

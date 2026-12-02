@@ -86,7 +86,7 @@ Windows 桌面端默认下载 `loopra-desktop-windows-<arch>-setup.exe`：按当
 
 PowerShell 桌面安装脚本优先运行安装包；指定的历史版本尚无安装包时，会提示并下载该版本的便携 EXE。
 
-当前源码构建矩阵已暂停 Windows 386 和 Linux ARMv7 两个 32 位目标，发布清单同步排除它们，包含两个 Windows 桌面安装包在内共发布 15 个包。恢复这些目标时，需要同时更新源码构建矩阵与本仓库 `.release/prepare-assets.mjs` 中的 `LOOPRAX_ASSETS` 清单。
+Linux 桌面端提供 x86-64（`amd64`）和 ARM64（`arm64`）的 `.deb`、`.rpm`、`.AppImage` 和裸二进制。DEB 和 RPM 安装后可从应用菜单启动，安装脚本仍使用裸二进制。当前源码构建矩阵暂停了 Windows 386 和 Linux ARMv7，发布清单同步排除这两个目标。
 
 ## 自动生成更新说明
 
@@ -186,6 +186,14 @@ export LOOPRA_MIRROR='https://gh-proxy.org/'; curl -fsSL https://raw.githubuserc
 
 应用内更新默认读取本仓库的最新 Release。`arm` 对应安装包名里的 `armv7`，不会误选 `arm64`。桌面进程只更新带 `desktop` 的附件。
 
+在 Linux 上，可以直接从 Release 下载对应架构的桌面包。
+
+- Debian / Ubuntu 使用 `sudo apt install ./<包名>.deb`。
+- Fedora 使用 `sudo dnf install ./<包名>.rpm`。
+- AppImage 使用 `chmod +x <包名>.AppImage` 后运行。系统需要 GTK 3 和 WebKitGTK 4.1 或 4.0。如果没有 FUSE，运行时加上 `--appimage-extract-and-run`。
+
+上述三种格式通过下载同格式的新版安装包升级。
+
 ## 本地构建
 
 在此仓库目录中准备源码（Go 见 `go.mod`，Node 22、pnpm 10）：
@@ -195,6 +203,13 @@ git clone --branch main --single-branch https://github.com/ezdemo/loopra.git sou
 bash source/scripts/package.sh --out dist
 ```
 
-脚本按 `source/scripts/package-matrix.txt` 交叉编译服务端和桌面端，输出文件名与 Release 附件一致。需要图标时安装 Python 和 Pillow。
+脚本按 `source/scripts/package-matrix.txt` 交叉编译服务端和桌面端。需要图标时安装 Python 和 Pillow。在 x86-64 或 ARM64 Linux 上，可用同一批桌面二进制生成两种架构的 Linux 安装包。
+
+```bash
+export RELEASE_VERSION=26.12.201
+bash source/scripts/package.sh --only desktop --os linux --out "$PWD/dist"
+bash .release/setup-linux-packaging.sh "$PWD/dist/tools"
+PATH="$PWD/dist/tools:$PATH" bash .release/package-linux-desktop.sh source dist "$RELEASE_VERSION"
+```
 
 本地验证：`node --test tests/*.test.mjs`，以及逐文件执行 `bash -n .release/<脚本>.sh`。

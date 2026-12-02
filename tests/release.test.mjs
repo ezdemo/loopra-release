@@ -33,6 +33,12 @@ const releasePackages = [
   'loopra-desktop-darwin-arm64.zip',
   'loopra-desktop-linux-amd64',
   'loopra-desktop-linux-arm64',
+  'loopra-desktop-linux-amd64.deb',
+  'loopra-desktop-linux-amd64.rpm',
+  'loopra-desktop-linux-amd64.AppImage',
+  'loopra-desktop-linux-arm64.deb',
+  'loopra-desktop-linux-arm64.rpm',
+  'loopra-desktop-linux-arm64.AppImage',
 ];
 function fixture(t) {
   const dir = mkdtempSync(join(tmpdir(), 'loopra-release-test-'));
@@ -57,6 +63,8 @@ test('reads the LoopraX version and rejects a mismatched tag or a development ve
 
 test('keeps LoopraX package names and still canonicalizes historical Loopra installers', () => {
   assert.equal(downloadName('loopra-desktop-windows-amd64-setup.exe'), 'loopra-desktop-windows-amd64-setup.exe');
+  assert.equal(downloadName('loopra-desktop-linux-arm64.rpm'), 'loopra-desktop-linux-arm64.rpm');
+  assert.equal(downloadName('loopra-desktop-linux-amd64.AppImage'), 'loopra-desktop-linux-amd64.AppImage');
   assert.equal(downloadName('loopra-desktop-darwin-arm64.zip'), 'loopra-desktop-darwin-arm64.zip');
   assert.equal(downloadName('loopra-windows-amd64.exe'), 'loopra-windows-amd64.exe');
   assert.equal(downloadName('Loopra-26.10.1-arm64-mac.zip'), 'Loopra-macos-arm64.zip');
@@ -64,15 +72,19 @@ test('keeps LoopraX package names and still canonicalizes historical Loopra inst
   assert.equal(downloadName('notes.md'), null);
 });
 
-test('legacy portable releases remain readable and new releases require both Windows installers', t => {
-  const legacy = releasePackages.filter(name => !name.endsWith('-setup.exe'));
-  assert.equal(isLoopraxRelease(legacy), true);
-  assert.equal(isLoopraxRelease(legacy, true), false);
-  assert.equal(isLoopraxRelease([...legacy, 'loopra-desktop-windows-amd64-setup.exe']), false);
+test('historical releases remain readable and current releases require complete installer sets', t => {
+  const preLinux = releasePackages.filter(name => !/\.(deb|rpm|AppImage)$/.test(name));
+  const portable = preLinux.filter(name => !name.endsWith('-setup.exe'));
+  assert.equal(isLoopraxRelease(preLinux), true);
+  assert.equal(isLoopraxRelease(portable), true);
+  assert.equal(isLoopraxRelease(preLinux, true), false);
+  assert.equal(isLoopraxRelease([...portable, 'loopra-desktop-windows-amd64-setup.exe']), false);
+  assert.equal(isLoopraxRelease([...preLinux, 'loopra-desktop-linux-amd64.deb']), false);
+  assert.equal(isLoopraxRelease(releasePackages.filter(name => !name.endsWith('-setup.exe'))), false);
   const dir = fixture(t);
   write(dir, 'release-metadata.json', JSON.stringify({ version: '26.11.105', npmVersion: '26.11.105', sourceSha: 'a'.repeat(40), sourceRepository: 'ezdemo/loopra', releaseRepository: 'ezdemo/loopra-release' }));
-  for (const name of legacy) write(dir, name, 'payload');
-  assert.throws(() => prepareAssets(dir), /including Windows installers/);
+  for (const name of preLinux) write(dir, name, 'payload');
+  assert.throws(() => prepareAssets(dir), /Linux desktop packages/);
 });
 
 test('prepares all active LoopraX packages without paused 32-bit targets and preserves metadata', t => {
@@ -95,8 +107,8 @@ test('prepares all active LoopraX packages without paused 32-bit targets and pre
   assert.equal(parseMetadata(notes).sourceRepository, 'ezdemo/loopra');
   assert.match(parseMetadata(notes).artifacts['loopra-linux-amd64'], /^[a-f0-9]{64}$/);
   assert.doesNotMatch(notes, /setup\.ps1|Loopra-macos|loopra-windows-386\.exe|loopra-linux-armv7/);
-  rmSync(join(dir, 'loopra-linux-amd64'));
-  assert.throws(() => prepareAssets(dir, join(dir, 'incomplete')), /Every LoopraX package, including Windows installers, is required/);
+  rmSync(join(dir, 'loopra-desktop-linux-arm64.AppImage'));
+  assert.throws(() => prepareAssets(dir, join(dir, 'incomplete')), /Linux desktop packages/);
 });
 
 test('stages all active LoopraX packages without paused 32-bit targets and rejects missing active targets', t => {
@@ -106,9 +118,9 @@ test('stages all active LoopraX packages without paused 32-bit targets and rejec
   const out = join(dir, 'out');
   assert.deepEqual(stageAssets(join(dir, 'bin'), out).sort(), [...releasePackages].sort());
   assert.deepEqual(readdirSync(out).sort(), [...releasePackages].sort());
-  rmSync(join(dir, 'bin', 'loopra-linux-amd64'));
+  rmSync(join(dir, 'bin', 'loopra-desktop-linux-amd64.rpm'));
   assert.throws(() => stageAssets(join(dir, 'bin'), join(dir, 'incomplete')),
-    /Missing LoopraX packages: loopra-linux-amd64$/);
+    /Missing LoopraX packages: loopra-desktop-linux-amd64\.rpm$/);
   mkdirSync(join(dir, 'empty'));
   assert.throws(() => stageAssets(join(dir, 'empty'), join(dir, 'other')), /Missing LoopraX packages/);
 });

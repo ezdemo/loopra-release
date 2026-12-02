@@ -91,6 +91,12 @@ test('mismatched build metadata cannot publish a draft', async () => {
     state => { state.release.tag_name = 'v26.10.1903'; },
     state => { state.metadata.releaseSha = 'c'.repeat(40); state.release.body = metadataComment(state.metadata); },
     state => { delete state.metadata.artifacts['loopra-linux-amd64']; state.release.body = metadataComment(state.metadata); },
+    state => {
+      for (const name of Object.keys(state.metadata.artifacts)) {
+        if (/\.(deb|rpm|AppImage)$/.test(name)) delete state.metadata.artifacts[name];
+      }
+      state.release.body = metadataComment(state.metadata);
+    },
   ]) {
     const { state, run } = fixture();
     change(state);
