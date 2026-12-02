@@ -4,6 +4,20 @@
 
 <!-- loopra-changelog:start -->
 
+<!-- loopra-release:v26.12.202:start -->
+## [26.12.202](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.202)
+
+发布日期：2026-12-02 15:15（UTC+8）
+
+### 新增
+
+- 支持识别已打包的 Linux 桌面构建。
+
+[查看完整源码变更](<https://github.com/ezdemo/loopra/compare/72597e131c4f682e185e2341e0ee9a3324804de5...8d54dec577c27383163befbe87535ce99a8b202a>) · 从 v26.12.201 到本次构建
+<!-- loopra-release:v26.12.202:end -->
+
+---
+
 <!-- loopra-release:v26.12.201:start -->
 ## [26.12.201](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.201)
 
