@@ -4,9 +4,11 @@ import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { metadataComment, validateMetadata } from './release-metadata.mjs';
 
-// Names produced by scripts/package.sh. Darwin desktop ships the zip,
+// Names produced by scripts/package.sh and package-linux-desktop.sh. Darwin desktop ships the zip,
 // which keeps the executable bit; the .app directory is not a release asset.
 // Windows 386 and Linux ARMv7 are paused in the source package matrix.
+const LINUX_DESKTOP_PACKAGES = ['amd64', 'arm64'].flatMap(arch =>
+  ['deb', 'rpm', 'AppImage'].map(format => `loopra-desktop-linux-${arch}.${format}`));
 export const LOOPRAX_ASSETS = [
   'loopra-windows-amd64.exe',
   'loopra-windows-arm64.exe',
@@ -23,13 +25,18 @@ export const LOOPRAX_ASSETS = [
   'loopra-desktop-darwin-arm64.zip',
   'loopra-desktop-linux-amd64',
   'loopra-desktop-linux-arm64',
+  ...LINUX_DESKTOP_PACKAGES,
 ];
 export const ANDROID_DEBUG_ASSET = 'loopra-mobile-android-arm64-debug.apk';
 
-export function isLoopraxRelease(names, requireInstallers = false) {
+export function isLoopraxRelease(names, requireCurrent = false) {
   const set = new Set(names);
-  const expected = !requireInstallers && !names.some(name => name.endsWith('-setup.exe'))
-    ? LOOPRAX_ASSETS.filter(name => !name.endsWith('-setup.exe')) : LOOPRAX_ASSETS;
+  let expected = LOOPRAX_ASSETS;
+  if (!requireCurrent && !LINUX_DESKTOP_PACKAGES.some(name => set.has(name))) {
+    // Historical releases predate Linux packages, and some also predate NSIS.
+    expected = expected.filter(name => !LINUX_DESKTOP_PACKAGES.includes(name));
+    if (!names.some(name => name.endsWith('-setup.exe'))) expected = expected.filter(name => !name.endsWith('-setup.exe'));
+  }
   const androidCount = set.has(ANDROID_DEBUG_ASSET) ? 1 : 0;
   return set.size === names.length && set.size === expected.length + androidCount && expected.every(name => set.has(name));
 }
@@ -96,7 +103,7 @@ export function hashFile(path, algorithm = 'sha256', encoding = 'hex') {
 export function prepareAssets(artifactDir, publishDir = resolve(artifactDir, 'publish'), { includeAndroid = false } = {}) {
   const metadata = validateMetadata(JSON.parse(readFileSync(resolve(artifactDir, 'release-metadata.json'), 'utf8')));
   const packages = readdirSync(artifactDir).filter(name => LOOPRAX_ASSETS.includes(name));
-  if (!isLoopraxRelease(packages, true)) throw new Error('Every LoopraX package, including Windows installers, is required');
+  if (!isLoopraxRelease(packages, true)) throw new Error('Every LoopraX package, including Windows installers and Linux desktop packages, is required');
   let android;
   if (includeAndroid) {
     const build = JSON.parse(readFileSync(resolve(artifactDir, 'android/android-build.json'), 'utf8'));
