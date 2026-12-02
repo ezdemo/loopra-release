@@ -4,6 +4,20 @@
 
 <!-- loopra-changelog:start -->
 
+<!-- loopra-release:v26.12.201:start -->
+## [26.12.201](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.201)
+
+发布日期：2026-12-02 14:45（UTC+8）
+
+### 新增
+
+- 连接器发现改用腾讯 MCP 市场，可从中发现可用连接器。
+
+[查看完整源码变更](<https://github.com/ezdemo/loopra/compare/3b072bef7760dbacafbd16b53925922af52b651a...72597e131c4f682e185e2341e0ee9a3324804de5>) · 从 v26.12.103 到本次构建
+<!-- loopra-release:v26.12.201:end -->
+
+---
+
 <!-- loopra-release:v26.12.103:start -->
 ## [26.12.103](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.103)
 
