@@ -45,7 +45,7 @@ $asset = "$prefix-windows-$arch-setup.exe"
 $version = if ($env:LOOPRA_VERSION) { $env:LOOPRA_VERSION } else { 'latest' }
 $releasePath = if ($version -eq 'latest') { 'latest/download' } else { "download/$version" }
 $mirror = $env:LOOPRA_MIRROR
-if ($UseDefaultMirror -and -not $mirror) { $mirror = 'https://gh-proxy.org/' }
+if ($UseDefaultMirror -and -not $mirror) { $mirror = 'https://v4.gh-proxy.org/' }
 $packageUrl = "https://github.com/ezdemo/loopra-release/releases/$releasePath/$asset"
 if ($mirror) { $packageUrl = $mirror.TrimEnd('/') + '/' + $packageUrl }
 

@@ -171,16 +171,16 @@ curl -fsSL https://raw.githubusercontent.com/ezdemo/loopra-release/main/.release
 Windows PowerShell：
 
 ```powershell
-$env:LOOPRA_MIRROR='https://gh-proxy.org/'; irm https://raw.githubusercontent.com/ezdemo/loopra-release/main/.release/setup.ps1 | iex
+$env:LOOPRA_MIRROR='https://v4.gh-proxy.org/'; irm https://raw.githubusercontent.com/ezdemo/loopra-release/main/.release/setup.ps1 | iex
 ```
 
 macOS / Linux：
 
 ```bash
-export LOOPRA_MIRROR='https://gh-proxy.org/'; curl -fsSL https://raw.githubusercontent.com/ezdemo/loopra-release/main/.release/setup.sh | bash
+export LOOPRA_MIRROR='https://v4.gh-proxy.org/'; curl -fsSL https://raw.githubusercontent.com/ezdemo/loopra-release/main/.release/setup.sh | bash
 ```
 
-未设置 `LOOPRA_MIRROR` 时：直连脚本走 GitHub 官方源，镜像脚本（`-mirror` 变体）默认使用 `gh-proxy.org`。
+未设置 `LOOPRA_MIRROR` 时：直连脚本走 GitHub 官方源，镜像脚本（`-mirror` 变体）默认使用 `v4.gh-proxy.org`。
 
 `main` 上的脚本默认安装最新的正式 Release，并按当前系统选择安装包。`LOOPRA_VERSION=v26.10.2901` 可指定版本。命令行装到 `~/.looprax/bin`（Windows 为 `%LOCALAPPDATA%\LoopraX\bin`）。macOS 桌面端解压到 `~/Applications/Loopra.app`。
 

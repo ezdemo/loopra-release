@@ -9,7 +9,7 @@
 set -euo pipefail
 
 VARIANT=web
-DEFAULT_MIRROR=https://gh-proxy.org/
+DEFAULT_MIRROR=https://v4.gh-proxy.org/
 
 RED='\033[0;31m'
 GREEN='\033[0;32m'

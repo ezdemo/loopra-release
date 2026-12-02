@@ -38,6 +38,7 @@ const { spawn, spawnSync } = require('child_process');
 // “<前缀>/https://github.com/...”）。仅对代理测速；GitHub 直连的 HEAD
 // 延迟不代表实际下载可用性（不准），不参与比拼，只作为全部失败时的回退。
 const MIRROR_OPTIONS = [
+  { label: 'v4.gh-proxy.org', value: 'https://v4.gh-proxy.org' },
   { label: 'gh-proxy.org', value: 'https://gh-proxy.org' },
   { label: 'ghfast.top', value: 'https://ghfast.top' },
   { label: 'gh-proxy.com', value: 'https://gh-proxy.com' },
