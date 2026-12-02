@@ -4,6 +4,19 @@
 
 <!-- loopra-changelog:start -->
 
+<!-- loopra-release:v26.12.207:start -->
+## [26.12.207](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.207)
+
+发布日期：2026-12-02 20:28（UTC+8）
+
+### 修复
+- 恢复Linux桌面终端和附件输入功能
+
+[查看完整源码变更](<https://github.com/ezdemo/loopra/compare/e70f0234cee7c7ffc92f80caa480ac792c026208...3e40ef10bbd0abbc503e0294a6f46da84929e7ba>) · 从 v26.12.206 到本次构建
+<!-- loopra-release:v26.12.207:end -->
+
+---
+
 <!-- loopra-release:v26.12.206:start -->
 ## [26.12.206](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.206)
 
