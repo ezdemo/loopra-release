@@ -4,6 +4,28 @@
 
 <!-- loopra-changelog:start -->
 
+<!-- loopra-release:v26.12.501:start -->
+## [26.12.501](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.501)
+
+发布日期：2026-12-05 18:03（UTC+8）
+
+### 新增
+- 接入西瓜播放器，支持音视频播放、下载与链接弹窗预览
+
+### 修复
+- 修复本地媒体弹窗标题显示问题
+- 修复西瓜播放器控制栏下载点击问题
+- 支持 /api/files/media 的 rk 鉴权
+- 修复弹窗 Esc 关闭问题
+
+### 改进
+- 引入完整 xgplayer 样式
+
+[查看完整源码变更](<https://github.com/ezdemo/loopra/compare/3e40ef10bbd0abbc503e0294a6f46da84929e7ba...14a87d635616170b82daf4ef68cdf59e8e20c0d1>) · 从 v26.12.207 到本次构建
+<!-- loopra-release:v26.12.501:end -->
+
+---
+
 <!-- loopra-release:v26.12.207:start -->
 ## [26.12.207](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.207)
 
