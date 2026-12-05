@@ -4,6 +4,21 @@
 
 <!-- loopra-changelog:start -->
 
+<!-- loopra-release:v26.12.502:start -->
+## [26.12.502](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.502)
+
+发布日期：2026-12-05 19:14（UTC+8）
+
+### 改进
+- 优化大图缩略图预览
+- 优化多图相册网格
+- 优化原图下载
+
+[查看完整源码变更](<https://github.com/ezdemo/loopra/compare/14a87d635616170b82daf4ef68cdf59e8e20c0d1...48edd8ce11cee0b40cc22205ecfbd911dd727f78>) · 从 v26.12.501 到本次构建
+<!-- loopra-release:v26.12.502:end -->
+
+---
+
 <!-- loopra-release:v26.12.501:start -->
 ## [26.12.501](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.501)
 
