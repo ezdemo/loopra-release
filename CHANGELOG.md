@@ -4,6 +4,20 @@
 
 <!-- loopra-changelog:start -->
 
+<!-- loopra-release:v26.12.601:start -->
+## [26.12.601](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.601)
+
+发布日期：2026-12-06 16:49（UTC+8）
+
+### 修复
+
+- 下载原图改为通过带访问密钥的请求获取，修复桌面端 `reason 20` 报错。
+
+[查看完整源码变更](<https://github.com/ezdemo/loopra/compare/48edd8ce11cee0b40cc22205ecfbd911dd727f78...6dc1c4982dd1a5fa7700d0b2c628a151cbc7dec0>) · 从 v26.12.502 到本次构建
+<!-- loopra-release:v26.12.601:end -->
+
+---
+
 <!-- loopra-release:v26.12.502:start -->
 ## [26.12.502](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.502)
 
