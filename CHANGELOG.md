@@ -4,6 +4,19 @@
 
 <!-- loopra-changelog:start -->
 
+<!-- loopra-release:v26.12.602:start -->
+## [26.12.602](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.602)
+
+发布日期：2026-12-06 19:11（UTC+8）
+
+### 新增
+- 新增 Loopra 办公工作台
+
+[查看完整源码变更](<https://github.com/ezdemo/loopra/compare/6dc1c4982dd1a5fa7700d0b2c628a151cbc7dec0...4eba1257d21e51dc04f9f7e26dc34e02dfe440a7>) · 从 v26.12.601 到本次构建
+<!-- loopra-release:v26.12.602:end -->
+
+---
+
 <!-- loopra-release:v26.12.601:start -->
 ## [26.12.601](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.601)
 
