@@ -4,6 +4,19 @@
 
 <!-- loopra-changelog:start -->
 
+<!-- loopra-release:v26.12.909:start -->
+## [26.12.909](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.909)
+
+发布日期：2026-12-09 18:02（UTC+8）
+
+### 改进
+- 禁用前端提示型 postinstall 脚本，优化安装与更新流程
+
+[查看完整源码变更](<https://github.com/ezdemo/loopra/compare/daa964167470ca9c8ee92d17d1062851c2953dc5...c403587d42edbb5b6b805d24bcca217eee0cbbe0>) · 从 v26.12.908 到本次构建
+<!-- loopra-release:v26.12.909:end -->
+
+---
+
 <!-- loopra-release:v26.12.908:start -->
 ## [26.12.908](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.908)
 
