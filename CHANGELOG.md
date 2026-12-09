@@ -4,6 +4,19 @@
 
 <!-- loopra-changelog:start -->
 
+<!-- loopra-release:v26.12.911:start -->
+## [26.12.911](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.911)
+
+发布日期：2026-12-09 20:35（UTC+8）
+
+### 改进
+- 将专家模块重构为每个专家独立的目录结构，每个目录包含知识、技能和提示词，便于管理和扩展。
+
+[查看完整源码变更](<https://github.com/ezdemo/loopra/compare/fcbdd0f1feb55521c0e526e1433a5891549369fc...071e3b676e700a6f2cf7c33441882ba8b0210898>) · 从 v26.12.910 到本次构建
+<!-- loopra-release:v26.12.911:end -->
+
+---
+
 <!-- loopra-release:v26.12.910:start -->
 ## [26.12.910](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.910)
 
