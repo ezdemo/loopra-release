@@ -4,6 +4,19 @@
 
 <!-- loopra-changelog:start -->
 
+<!-- loopra-release:v26.12.913:start -->
+## [26.12.913](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.913)
+
+发布日期：2026-12-09 21:18（UTC+8）
+
+### 改进
+- 定时任务现在可以识别当前会话
+
+[查看完整源码变更](<https://github.com/ezdemo/loopra/compare/e5db9c85081545d0bc49ee5f6483d345af3ca13f...d0edb1a23df9f9cffd034cca606fe35f171ac9a6>) · 从 v26.12.912 到本次构建
+<!-- loopra-release:v26.12.913:end -->
+
+---
+
 <!-- loopra-release:v26.12.912:start -->
 ## [26.12.912](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.912)
 
