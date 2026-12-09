@@ -4,6 +4,26 @@
 
 <!-- loopra-changelog:start -->
 
+<!-- loopra-release:v26.12.905:start -->
+## [26.12.905](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.905)
+
+发布日期：2026-12-09 16:19（UTC+8）
+
+### 新增
+- 使用国内镜像源用于本地知识模型
+- 默认推荐三个本地向量模型
+
+### 改进
+- 简化知识选择器弹出框
+- 将知识库设置改为居中弹窗
+- 优化知识库与专家页面布局与视觉样式
+- 优化设置弹窗模型卡片列表
+
+[查看完整源码变更](<https://github.com/ezdemo/loopra/compare/471386d909042a7996f43c356d15ed6d337b1ece...944b054508b4a4db4737cc9f045f43d05e731238>) · 从 v26.12.903 到本次构建
+<!-- loopra-release:v26.12.905:end -->
+
+---
+
 <!-- loopra-release:v26.12.903:start -->
 ## [26.12.903](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.903)
 
