@@ -4,6 +4,23 @@
 
 <!-- loopra-changelog:start -->
 
+<!-- loopra-release:v26.12.908:start -->
+## [26.12.908](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.908)
+
+发布日期：2026-12-09 17:49（UTC+8）
+
+### 新增
+- 支持办公会话项目分组，并支持会话拖拽排序。
+
+### 修复
+- 补齐办公会话分组入口与操作。
+- 对齐办公会话子项图标。
+
+[查看完整源码变更](<https://github.com/ezdemo/loopra/compare/3304231eac34f8033d16d53d193166a1e9ca31d1...daa964167470ca9c8ee92d17d1062851c2953dc5>) · 从 v26.12.907 到本次构建
+<!-- loopra-release:v26.12.908:end -->
+
+---
+
 <!-- loopra-release:v26.12.907:start -->
 ## [26.12.907](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.907)
 
