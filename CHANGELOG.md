@@ -4,6 +4,19 @@
 
 <!-- loopra-changelog:start -->
 
+<!-- loopra-release:v26.12.907:start -->
+## [26.12.907](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.907)
+
+发布日期：2026-12-09 17:07（UTC+8）
+
+### 新增
+- 工作台模式现在会持久化到服务器，重新登录或切换设备后仍能保留您的偏好设置。
+
+[查看完整源码变更](<https://github.com/ezdemo/loopra/compare/944b054508b4a4db4737cc9f045f43d05e731238...3304231eac34f8033d16d53d193166a1e9ca31d1>) · 从 v26.12.906 到本次构建
+<!-- loopra-release:v26.12.907:end -->
+
+---
+
 <!-- loopra-release:v26.12.906:start -->
 ## [26.12.906](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.906)
 
