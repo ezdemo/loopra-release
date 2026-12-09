@@ -4,6 +4,19 @@
 
 <!-- loopra-changelog:start -->
 
+<!-- loopra-release:v26.12.914:start -->
+## [26.12.914](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.914)
+
+发布日期：2026-12-09 21:34（UTC+8）
+
+### 改进
+- 保持会话提示前缀缓存，以提升相关功能的响应效率。
+
+[查看完整源码变更](<https://github.com/ezdemo/loopra/compare/d0edb1a23df9f9cffd034cca606fe35f171ac9a6...7c5eca4d55922f5c0d0766df19b70a2dcea1daa6>) · 从 v26.12.913 到本次构建
+<!-- loopra-release:v26.12.914:end -->
+
+---
+
 <!-- loopra-release:v26.12.913:start -->
 ## [26.12.913](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.913)
 
