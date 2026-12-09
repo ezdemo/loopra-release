@@ -4,6 +4,19 @@
 
 <!-- loopra-changelog:start -->
 
+<!-- loopra-release:v26.12.902:start -->
+## [26.12.902](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.902)
+
+发布日期：2026-12-09 14:59（UTC+8）
+
+### 新增
+- 新增独立的办公专家管理页
+
+[查看完整源码变更](<https://github.com/ezdemo/loopra/compare/82d59c350effd02c5d319065bf866eef79d756a1...f2da531367cc8c386ceb69621616f06e19727929>) · 从 v26.12.901 到本次构建
+<!-- loopra-release:v26.12.902:end -->
+
+---
+
 <!-- loopra-release:v26.12.901:start -->
 ## [26.12.901](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.901)
 
