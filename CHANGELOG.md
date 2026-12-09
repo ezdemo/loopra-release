@@ -4,6 +4,19 @@
 
 <!-- loopra-changelog:start -->
 
+<!-- loopra-release:v26.12.903:start -->
+## [26.12.903](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.903)
+
+发布日期：2026-12-09 15:39（UTC+8）
+
+### 新增
+- 新增文档知识库与原生对话检索。
+
+[查看完整源码变更](<https://github.com/ezdemo/loopra/compare/f2da531367cc8c386ceb69621616f06e19727929...471386d909042a7996f43c356d15ed6d337b1ece>) · 从 v26.12.902 到本次构建
+<!-- loopra-release:v26.12.903:end -->
+
+---
+
 <!-- loopra-release:v26.12.902:start -->
 ## [26.12.902](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.902)
 
