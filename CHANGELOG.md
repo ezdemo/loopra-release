@@ -4,6 +4,19 @@
 
 <!-- loopra-changelog:start -->
 
+<!-- loopra-release:v26.12.915:start -->
+## [26.12.915](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.915)
+
+发布日期：2026-12-09 21:50（UTC+8）
+
+### 新增
+- 定时同步会话列表
+
+[查看完整源码变更](<https://github.com/ezdemo/loopra/compare/7c5eca4d55922f5c0d0766df19b70a2dcea1daa6...cc40bce3b5ec68306385ed4a649dee1409b8ce32>) · 从 v26.12.914 到本次构建
+<!-- loopra-release:v26.12.915:end -->
+
+---
+
 <!-- loopra-release:v26.12.914:start -->
 ## [26.12.914](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.914)
 
