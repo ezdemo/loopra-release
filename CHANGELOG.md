@@ -4,6 +4,19 @@
 
 <!-- loopra-changelog:start -->
 
+<!-- loopra-release:v26.12.912:start -->
+## [26.12.912](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.912)
+
+发布日期：2026-12-09 20:49（UTC+8）
+
+### 新增
+- 支持 Agent 配置定时任务
+
+[查看完整源码变更](<https://github.com/ezdemo/loopra/compare/071e3b676e700a6f2cf7c33441882ba8b0210898...e5db9c85081545d0bc49ee5f6483d345af3ca13f>) · 从 v26.12.911 到本次构建
+<!-- loopra-release:v26.12.912:end -->
+
+---
+
 <!-- loopra-release:v26.12.911:start -->
 ## [26.12.911](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.911)
 
