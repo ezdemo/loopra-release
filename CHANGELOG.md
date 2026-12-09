@@ -4,6 +4,19 @@
 
 <!-- loopra-changelog:start -->
 
+<!-- loopra-release:v26.12.910:start -->
+## [26.12.910](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.910)
+
+发布日期：2026-12-09 20:10（UTC+8）
+
+### 新增
+- 支持办公定时任务
+
+[查看完整源码变更](<https://github.com/ezdemo/loopra/compare/c403587d42edbb5b6b805d24bcca217eee0cbbe0...fcbdd0f1feb55521c0e526e1433a5891549369fc>) · 从 v26.12.909 到本次构建
+<!-- loopra-release:v26.12.910:end -->
+
+---
+
 <!-- loopra-release:v26.12.909:start -->
 ## [26.12.909](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.909)
 
