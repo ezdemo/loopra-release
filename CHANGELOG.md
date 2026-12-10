@@ -4,6 +4,22 @@
 
 <!-- loopra-changelog:start -->
 
+<!-- loopra-release:v26.12.1011:start -->
+## [26.12.1011](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.1011)
+
+发布日期：2026-12-10 15:00（UTC+8）
+
+### 修复
+- 恢复正常办公专家选择功能
+
+### 改进
+- 弱化办公首页关怀横幅，优化首页布局
+
+[查看完整源码变更](<https://github.com/ezdemo/loopra/compare/d573393a8beff8c6a08b30a562b8bcf864fe9615...56ac53905e5f2ed233efc230519582f7746a003c>) · 从 v26.12.1009 到本次构建
+<!-- loopra-release:v26.12.1011:end -->
+
+---
+
 <!-- loopra-release:v26.12.1009:start -->
 ## [26.12.1009](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.1009)
 
