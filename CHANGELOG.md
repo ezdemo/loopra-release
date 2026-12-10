@@ -4,6 +4,19 @@
 
 <!-- loopra-changelog:start -->
 
+<!-- loopra-release:v26.12.1003:start -->
+## [26.12.1003](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.1003)
+
+发布日期：2026-12-10 10:28（UTC+8）
+
+### 修复
+- 修复办公会话中工具功能异常，确保完整项目工具表与基础文件工具正常使用。
+
+[查看完整源码变更](<https://github.com/ezdemo/loopra/compare/a12e8467731ebbd77c884fa236b18a76d7d94e40...2c026f6ef9ff7fc9aa116a30fd43a8bde72b7e0b>) · 从 v26.12.1002 到本次构建
+<!-- loopra-release:v26.12.1003:end -->
+
+---
+
 <!-- loopra-release:v26.12.1002:start -->
 ## [26.12.1002](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.1002)
 
