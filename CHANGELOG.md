@@ -4,6 +4,19 @@
 
 <!-- loopra-changelog:start -->
 
+<!-- loopra-release:v26.12.1002:start -->
+## [26.12.1002](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.1002)
+
+发布日期：2026-12-10 10:15（UTC+8）
+
+### 新增
+- 启动时等待工作台配置完成后再继续后续流程。
+
+[查看完整源码变更](<https://github.com/ezdemo/loopra/compare/12588cfe4aea3027ff1810fd38758594d4a280fb...a12e8467731ebbd77c884fa236b18a76d7d94e40>) · 从 v26.12.1001 到本次构建
+<!-- loopra-release:v26.12.1002:end -->
+
+---
+
 <!-- loopra-release:v26.12.1001:start -->
 ## [26.12.1001](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.1001)
 
