@@ -4,6 +4,19 @@
 
 <!-- loopra-changelog:start -->
 
+<!-- loopra-release:v26.12.1001:start -->
+## [26.12.1001](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.1001)
+
+发布日期：2026-12-10 09:50（UTC+8）
+
+### 改进
+- 不再显示办公提示的空占位符
+
+[查看完整源码变更](<https://github.com/ezdemo/loopra/compare/cc40bce3b5ec68306385ed4a649dee1409b8ce32...12588cfe4aea3027ff1810fd38758594d4a280fb>) · 从 v26.12.915 到本次构建
+<!-- loopra-release:v26.12.1001:end -->
+
+---
+
 <!-- loopra-release:v26.12.915:start -->
 ## [26.12.915](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.915)
 
