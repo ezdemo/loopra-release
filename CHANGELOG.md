@@ -4,6 +4,19 @@
 
 <!-- loopra-changelog:start -->
 
+<!-- loopra-release:v26.12.1015:start -->
+## [26.12.1015](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.1015)
+
+发布日期：2026-12-10 21:50（UTC+8）
+
+### 修复
+- 修复切换专家时首页内容发生重排和重新挂载的问题。
+
+[查看完整源码变更](<https://github.com/ezdemo/loopra/compare/c51d8d6849b28448518f2a73aa6e1954d837a7aa...9c0bd7ab3aeb865118d907ee11fa9bb0ddb7d3db>) · 从 v26.12.1014 到本次构建
+<!-- loopra-release:v26.12.1015:end -->
+
+---
+
 <!-- loopra-release:v26.12.1014:start -->
 ## [26.12.1014](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.1014)
 
