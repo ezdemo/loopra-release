@@ -4,6 +4,20 @@
 
 <!-- loopra-changelog:start -->
 
+<!-- loopra-release:v26.12.1012:start -->
+## [26.12.1012](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.1012)
+
+发布日期：2026-12-10 16:47（UTC+8）
+
+### 新增
+
+- 办公模式支持检索其他会话。
+
+[查看完整源码变更](<https://github.com/ezdemo/loopra/compare/56ac53905e5f2ed233efc230519582f7746a003c...a889a61c3f5bd590c8697d0bc731763a33795fec>) · 从 v26.12.1011 到本次构建
+<!-- loopra-release:v26.12.1012:end -->
+
+---
+
 <!-- loopra-release:v26.12.1011:start -->
 ## [26.12.1011](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.1011)
 
