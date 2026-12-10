@@ -4,6 +4,19 @@
 
 <!-- loopra-changelog:start -->
 
+<!-- loopra-release:v26.12.1013:start -->
+## [26.12.1013](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.1013)
+
+发布日期：2026-12-10 17:48（UTC+8）
+
+### 新增
+- 新增办公文档和媒体文件预览功能
+
+[查看完整源码变更](<https://github.com/ezdemo/loopra/compare/a889a61c3f5bd590c8697d0bc731763a33795fec...60b9c2c5cd3f28f04af018533f2a85addb1dcd45>) · 从 v26.12.1012 到本次构建
+<!-- loopra-release:v26.12.1013:end -->
+
+---
+
 <!-- loopra-release:v26.12.1012:start -->
 ## [26.12.1012](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.1012)
 
