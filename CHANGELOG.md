@@ -4,6 +4,23 @@
 
 <!-- loopra-changelog:start -->
 
+<!-- loopra-release:v26.12.1014:start -->
+## [26.12.1014](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.1014)
+
+发布日期：2026-12-10 20:06（UTC+8）
+
+### 新增
+- 默认使用 HTML 预览方式打开文件。
+
+### 修复
+- 解决 HTML 预览中相对资源路径解析错误的问题。
+- 补齐 HTML 预览所需的静态资源支持。
+
+[查看完整源码变更](<https://github.com/ezdemo/loopra/compare/60b9c2c5cd3f28f04af018533f2a85addb1dcd45...c51d8d6849b28448518f2a73aa6e1954d837a7aa>) · 从 v26.12.1013 到本次构建
+<!-- loopra-release:v26.12.1014:end -->
+
+---
+
 <!-- loopra-release:v26.12.1013:start -->
 ## [26.12.1013](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.1013)
 
