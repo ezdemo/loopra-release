@@ -4,6 +4,19 @@
 
 <!-- loopra-changelog:start -->
 
+<!-- loopra-release:v26.12.1006:start -->
+## [26.12.1006](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.1006)
+
+发布日期：2026-12-10 11:28（UTC+8）
+
+### 新增
+- 默认将 Markdown 文件以渲染预览方式打开。
+
+[查看完整源码变更](<https://github.com/ezdemo/loopra/compare/7567b7f702f15e18c62493ea2cf9a9b513a9201e...76b917104946f6e53fa05daac88f38e176378911>) · 从 v26.12.1005 到本次构建
+<!-- loopra-release:v26.12.1006:end -->
+
+---
+
 <!-- loopra-release:v26.12.1005:start -->
 ## [26.12.1005](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.1005)
 
