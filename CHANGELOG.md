@@ -4,6 +4,20 @@
 
 <!-- loopra-changelog:start -->
 
+<!-- loopra-release:v26.12.1005:start -->
+## [26.12.1005](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.1005)
+
+发布日期：2026-12-10 11:12（UTC+8）
+
+### 新增
+- 办公专家图标：新增生成的办公专家图标，并重新设计为3D玻璃徽章样式，采用全出血方形布局。
+- 办公日记：新增办公日记功能，包含9个部分，支持自动整合。
+
+[查看完整源码变更](<https://github.com/ezdemo/loopra/compare/2c026f6ef9ff7fc9aa116a30fd43a8bde72b7e0b...7567b7f702f15e18c62493ea2cf9a9b513a9201e>) · 从 v26.12.1003 到本次构建
+<!-- loopra-release:v26.12.1005:end -->
+
+---
+
 <!-- loopra-release:v26.12.1003:start -->
 ## [26.12.1003](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.1003)
 
