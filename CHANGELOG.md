@@ -4,6 +4,20 @@
 
 <!-- loopra-changelog:start -->
 
+<!-- loopra-release:v26.12.1016:start -->
+## [26.12.1016](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.1016)
+
+发布日期：2026-12-10 22:01（UTC+8）
+
+### 改进
+
+- 重做启动加载界面。
+
+[查看完整源码变更](<https://github.com/ezdemo/loopra/compare/9c0bd7ab3aeb865118d907ee11fa9bb0ddb7d3db...30d999030caaf34134bb9466b2e2e51f79ae4721>) · 从 v26.12.1015 到本次构建
+<!-- loopra-release:v26.12.1016:end -->
+
+---
+
 <!-- loopra-release:v26.12.1015:start -->
 ## [26.12.1015](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.1015)
 
