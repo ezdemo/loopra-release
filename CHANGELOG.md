@@ -4,6 +4,19 @@
 
 <!-- loopra-changelog:start -->
 
+<!-- loopra-release:v26.12.1007:start -->
+## [26.12.1007](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.1007)
+
+发布日期：2026-12-10 13:52（UTC+8）
+
+### 新增
+- 强调选中的办公专家图标
+
+[查看完整源码变更](<https://github.com/ezdemo/loopra/compare/76b917104946f6e53fa05daac88f38e176378911...2d50fb1d401d7cf3c04a44de83657307064480f9>) · 从 v26.12.1006 到本次构建
+<!-- loopra-release:v26.12.1007:end -->
+
+---
+
 <!-- loopra-release:v26.12.1006:start -->
 ## [26.12.1006](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.1006)
 
