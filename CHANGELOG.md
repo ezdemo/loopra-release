@@ -4,6 +4,22 @@
 
 <!-- loopra-changelog:start -->
 
+<!-- loopra-release:v26.12.1009:start -->
+## [26.12.1009](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.1009)
+
+发布日期：2026-12-10 14:42（UTC+8）
+
+### 新增
+- 恢复圆形办公室专家图标
+
+### 修复
+- 修复滚动时突出的办公室图标被遮挡的问题
+
+[查看完整源码变更](<https://github.com/ezdemo/loopra/compare/f9dabaad00fad7400430317e6ef216678d9bde8e...d573393a8beff8c6a08b30a562b8bcf864fe9615>) · 从 v26.12.1008 到本次构建
+<!-- loopra-release:v26.12.1009:end -->
+
+---
+
 <!-- loopra-release:v26.12.1008:start -->
 ## [26.12.1008](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.1008)
 
