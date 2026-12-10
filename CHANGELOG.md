@@ -4,6 +4,20 @@
 
 <!-- loopra-changelog:start -->
 
+<!-- loopra-release:v26.12.1017:start -->
+## [26.12.1017](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.1017)
+
+发布日期：2026-12-10 23:10（UTC+8）
+
+### 更新内容
+
+- feat: 左侧导航栏支持图标与文字两种模式 ([8183e45](https://github.com/ezdemo/loopra/commit/8183e45172107a048df9be749bc596237989fb51))
+
+[查看完整源码变更](<https://github.com/ezdemo/loopra/compare/30d999030caaf34134bb9466b2e2e51f79ae4721...8183e45172107a048df9be749bc596237989fb51>) · 从 v26.12.1016 到本次构建
+<!-- loopra-release:v26.12.1017:end -->
+
+---
+
 <!-- loopra-release:v26.12.1016:start -->
 ## [26.12.1016](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.1016)
 
