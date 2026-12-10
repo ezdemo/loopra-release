@@ -4,6 +4,20 @@
 
 <!-- loopra-changelog:start -->
 
+<!-- loopra-release:v26.12.1008:start -->
+## [26.12.1008](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.1008)
+
+发布日期：2026-12-10 14:26（UTC+8）
+
+### 修复
+
+- 修复文档预览中裸 Markdown 文件链接无法正确解析的问题。
+
+[查看完整源码变更](<https://github.com/ezdemo/loopra/compare/2d50fb1d401d7cf3c04a44de83657307064480f9...f9dabaad00fad7400430317e6ef216678d9bde8e>) · 从 v26.12.1007 到本次构建
+<!-- loopra-release:v26.12.1008:end -->
+
+---
+
 <!-- loopra-release:v26.12.1007:start -->
 ## [26.12.1007](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.1007)
 
