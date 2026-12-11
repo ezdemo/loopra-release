@@ -4,6 +4,19 @@
 
 <!-- loopra-changelog:start -->
 
+<!-- loopra-release:v26.12.1104:start -->
+## [26.12.1104](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.1104)
+
+发布日期：2026-12-11 11:00（UTC+8）
+
+### 修复
+- 修复办公专家选择无法持久化的问题
+
+[查看完整源码变更](<https://github.com/ezdemo/loopra/compare/a154ac876d16e115a15195943c60be78f8bc2619...1c363d4c529b83ea43c9c0245d4e7080c8e5d875>) · 从 v26.12.1103 到本次构建
+<!-- loopra-release:v26.12.1104:end -->
+
+---
+
 <!-- loopra-release:v26.12.1103:start -->
 ## [26.12.1103](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.1103)
 
