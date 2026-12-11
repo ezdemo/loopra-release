@@ -4,6 +4,19 @@
 
 <!-- loopra-changelog:start -->
 
+<!-- loopra-release:v26.12.1102:start -->
+## [26.12.1102](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.1102)
+
+发布日期：2026-12-11 09:40（UTC+8）
+
+### 修复
+- 为左侧导航选中态补齐横向留白
+
+[查看完整源码变更](<https://github.com/ezdemo/loopra/compare/32a19a7788026bc325f209b2a8e0c42837692bf1...e9dafc299921a15eeb489e07c09958febb0cd3a9>) · 从 v26.12.1101 到本次构建
+<!-- loopra-release:v26.12.1102:end -->
+
+---
+
 <!-- loopra-release:v26.12.1101:start -->
 ## [26.12.1101](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.1101)
 
