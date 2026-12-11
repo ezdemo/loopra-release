@@ -4,6 +4,20 @@
 
 <!-- loopra-changelog:start -->
 
+<!-- loopra-release:v26.12.1101:start -->
+## [26.12.1101](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.1101)
+
+发布日期：2026-12-11 09:29（UTC+8）
+
+### 更新内容
+
+- fix: 移除重复的悬浮提示 ([32a19a7](https://github.com/ezdemo/loopra/commit/32a19a7788026bc325f209b2a8e0c42837692bf1))
+
+[查看完整源码变更](<https://github.com/ezdemo/loopra/compare/8183e45172107a048df9be749bc596237989fb51...32a19a7788026bc325f209b2a8e0c42837692bf1>) · 从 v26.12.1017 到本次构建
+<!-- loopra-release:v26.12.1101:end -->
+
+---
+
 <!-- loopra-release:v26.12.1017:start -->
 ## [26.12.1017](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.1017)
 
