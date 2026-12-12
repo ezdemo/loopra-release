@@ -4,6 +4,19 @@
 
 <!-- loopra-changelog:start -->
 
+<!-- loopra-release:v26.12.1205:start -->
+## [26.12.1205](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.1205)
+
+发布日期：2026-12-12 17:01（UTC+8）
+
+### 改进
+- 收紧工作台布局，简化侧栏和输入框样式
+
+[查看完整源码变更](<https://github.com/ezdemo/loopra/compare/5d835ee86ad16c5990f307e34e932e4be458f5af...15e9304bcbee517e145a12693539c31ecf38ce57>) · 从 v26.12.1204 到本次构建
+<!-- loopra-release:v26.12.1205:end -->
+
+---
+
 <!-- loopra-release:v26.12.1204:start -->
 ## [26.12.1204](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.1204)
 
