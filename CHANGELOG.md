@@ -4,6 +4,19 @@
 
 <!-- loopra-changelog:start -->
 
+<!-- loopra-release:v26.12.1208:start -->
+## [26.12.1208](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.1208)
+
+发布日期：2026-12-12 22:09（UTC+8）
+
+### 修复
+- 修复了按工作台右键时，目标控制浏览器原生菜单的问题。
+
+[查看完整源码变更](<https://github.com/ezdemo/loopra/compare/172a7bc3cf76355015ee49b4e009fdf5efe5dc42...cf2e5c9ee223d58686dff30bced7dcd982dacfde>) · 从 v26.12.1207 到本次构建
+<!-- loopra-release:v26.12.1208:end -->
+
+---
+
 <!-- loopra-release:v26.12.1207:start -->
 ## [26.12.1207](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.1207)
 
