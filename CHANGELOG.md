@@ -4,6 +4,20 @@
 
 <!-- loopra-changelog:start -->
 
+<!-- loopra-release:v26.12.1201:start -->
+## [26.12.1201](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.1201)
+
+发布日期：2026-12-12 10:11（UTC+8）
+
+### 改进
+- 优化工作台视觉层次与交互动效，提升界面操作反馈。
+- 首页新增输入快捷操作，方便快速发起任务。
+
+[查看完整源码变更](<https://github.com/ezdemo/loopra/compare/1c363d4c529b83ea43c9c0245d4e7080c8e5d875...1767b821b8e87bee91cdb9a4ddc6eaf9649da10a>) · 从 v26.12.1104 到本次构建
+<!-- loopra-release:v26.12.1201:end -->
+
+---
+
 <!-- loopra-release:v26.12.1104:start -->
 ## [26.12.1104](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.1104)
 
