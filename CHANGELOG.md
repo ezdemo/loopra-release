@@ -4,6 +4,19 @@
 
 <!-- loopra-changelog:start -->
 
+<!-- loopra-release:v26.12.1209:start -->
+## [26.12.1209](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.1209)
+
+发布日期：2026-12-12 22:24（UTC+8）
+
+### 修复
+- 调整工作台欢迎页背景文字的位置和间距，改善显示效果。
+
+[查看完整源码变更](<https://github.com/ezdemo/loopra/compare/cf2e5c9ee223d58686dff30bced7dcd982dacfde...3e5636fd4a2d0c36079b8286b57f67029f36f74d>) · 从 v26.12.1208 到本次构建
+<!-- loopra-release:v26.12.1209:end -->
+
+---
+
 <!-- loopra-release:v26.12.1208:start -->
 ## [26.12.1208](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.1208)
 
