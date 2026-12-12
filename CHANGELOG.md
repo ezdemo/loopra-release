@@ -4,6 +4,22 @@
 
 <!-- loopra-changelog:start -->
 
+<!-- loopra-release:v26.12.1210:start -->
+## [26.12.1210](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.1210)
+
+发布日期：2026-12-12 22:41（UTC+8）
+
+### 改进
+
+- 优化桌宠拖动流畅度与方向反馈。
+- 改进右键菜单交互。
+- 桌宠移出屏幕后自动恢复到可见位置。
+
+[查看完整源码变更](<https://github.com/ezdemo/loopra/compare/3e5636fd4a2d0c36079b8286b57f67029f36f74d...52d08843a4fda9ad0aee3c693925f9ba6ff3c071>) · 从 v26.12.1209 到本次构建
+<!-- loopra-release:v26.12.1210:end -->
+
+---
+
 <!-- loopra-release:v26.12.1209:start -->
 ## [26.12.1209](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.1209)
 
