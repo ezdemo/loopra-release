@@ -4,6 +4,19 @@
 
 <!-- loopra-changelog:start -->
 
+<!-- loopra-release:v26.12.1206:start -->
+## [26.12.1206](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.1206)
+
+发布日期：2026-12-12 21:33（UTC+8）
+
+### 新增
+- 工作台右侧栏已重构，并新增办公模式插件面板支持。
+
+[查看完整源码变更](<https://github.com/ezdemo/loopra/compare/15e9304bcbee517e145a12693539c31ecf38ce57...49d7c45a9204aa4405b58792b4606c9bc5b4b5b9>) · 从 v26.12.1205 到本次构建
+<!-- loopra-release:v26.12.1206:end -->
+
+---
+
 <!-- loopra-release:v26.12.1205:start -->
 ## [26.12.1205](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.1205)
 
