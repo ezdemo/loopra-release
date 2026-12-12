@@ -4,6 +4,19 @@
 
 <!-- loopra-changelog:start -->
 
+<!-- loopra-release:v26.12.1207:start -->
+## [26.12.1207](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.1207)
+
+发布日期：2026-12-12 21:50（UTC+8）
+
+### 新增
+- 为工作台导航栏、项目和会话添加右键菜单
+
+[查看完整源码变更](<https://github.com/ezdemo/loopra/compare/49d7c45a9204aa4405b58792b4606c9bc5b4b5b9...172a7bc3cf76355015ee49b4e009fdf5efe5dc42>) · 从 v26.12.1206 到本次构建
+<!-- loopra-release:v26.12.1207:end -->
+
+---
+
 <!-- loopra-release:v26.12.1206:start -->
 ## [26.12.1206](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.1206)
 
