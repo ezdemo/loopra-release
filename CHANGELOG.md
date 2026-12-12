@@ -4,6 +4,19 @@
 
 <!-- loopra-changelog:start -->
 
+<!-- loopra-release:v26.12.1204:start -->
+## [26.12.1204](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.1204)
+
+发布日期：2026-12-12 16:28（UTC+8）
+
+### 改进
+- 优化消息输入框的紧凑布局，并支持多行输入时自适应高度。
+
+[查看完整源码变更](<https://github.com/ezdemo/loopra/compare/54ed7827a6af8c77004fc8b75b17df7d3d0c67e6...5d835ee86ad16c5990f307e34e932e4be458f5af>) · 从 v26.12.1203 到本次构建
+<!-- loopra-release:v26.12.1204:end -->
+
+---
+
 <!-- loopra-release:v26.12.1203:start -->
 ## [26.12.1203](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.1203)
 
