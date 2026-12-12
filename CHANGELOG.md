@@ -4,6 +4,19 @@
 
 <!-- loopra-changelog:start -->
 
+<!-- loopra-release:v26.12.1203:start -->
+## [26.12.1203](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.1203)
+
+发布日期：2026-12-12 16:05（UTC+8）
+
+### 改进
+- 优化侧栏新建会话按钮和会话选中样式，提升界面交互体验。
+
+[查看完整源码变更](<https://github.com/ezdemo/loopra/compare/bb10af1fabd7afab5f14e312a9245c9dc2b6bee7...54ed7827a6af8c77004fc8b75b17df7d3d0c67e6>) · 从 v26.12.1202 到本次构建
+<!-- loopra-release:v26.12.1203:end -->
+
+---
+
 <!-- loopra-release:v26.12.1202:start -->
 ## [26.12.1202](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.1202)
 
