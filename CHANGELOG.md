@@ -4,6 +4,20 @@
 
 <!-- loopra-changelog:start -->
 
+<!-- loopra-release:v26.12.1202:start -->
+## [26.12.1202](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.1202)
+
+发布日期：2026-12-12 15:52（UTC+8）
+
+### 新增
+- 为首页添加了可交互的汉字背景动效
+- 将编程首页输入框置底，并与办公模式对齐
+
+[查看完整源码变更](<https://github.com/ezdemo/loopra/compare/1767b821b8e87bee91cdb9a4ddc6eaf9649da10a...bb10af1fabd7afab5f14e312a9245c9dc2b6bee7>) · 从 v26.12.1201 到本次构建
+<!-- loopra-release:v26.12.1202:end -->
+
+---
+
 <!-- loopra-release:v26.12.1201:start -->
 ## [26.12.1201](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.1201)
 
