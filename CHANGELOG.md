@@ -4,6 +4,35 @@
 
 <!-- loopra-changelog:start -->
 
+<!-- loopra-release:v26.12.1401:start -->
+## [26.12.1401](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.1401)
+
+发布日期：2026-12-14 21:37（UTC+8）
+
+### 新增
+- 支持在内置终端中选择默认 Shell。
+
+### 改进
+- 改进了 Windows 终端检测逻辑。
+
+[查看完整源码变更](<https://github.com/ezdemo/loopra/compare/9a90f0e18985283186464b44d63b0e20db2aa8a9...eeabf15b94db69128cb11701b7a5205a41e79adc>) · 从 v26.12.1212 到本次构建
+<!-- loopra-release:v26.12.1401:end -->
+
+---
+
+<!-- loopra-release:v26.12.1212:start -->
+## [26.12.1212](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.1212)
+
+发布日期：2026-12-12 23:55（UTC+8）
+
+### 新增
+- 工作台加载页新增动态中文字块和方块加载指示器，提升加载过程中的视觉反馈。
+
+[查看完整源码变更](<https://github.com/ezdemo/loopra/compare/e469e7e2b29d0ca3546e7bae377bfb09167cb0dc...9a90f0e18985283186464b44d63b0e20db2aa8a9>) · 从 v26.12.1211 到本次构建
+<!-- loopra-release:v26.12.1212:end -->
+
+---
+
 <!-- loopra-release:v26.12.1211:start -->
 ## [26.12.1211](https://github.com/ezdemo/loopra-release/releases/tag/v26.12.1211)
 
